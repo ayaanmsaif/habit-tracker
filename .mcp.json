@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "dew": {
+      "type": "http",
+      "url": "${DEW_MCP_URL:-http://localhost:8787/mcp}",
+      "headers": {
+        "Authorization": "Bearer ${DEW_AGENT_TOKEN}"
+      }
+    }
+  }
+}

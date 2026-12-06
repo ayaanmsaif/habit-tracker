@@ -1,0 +1,12 @@
+node_modules/
+dist/
+data/
+.env
+.env.*
+!.env.example
+*.log
+.taste-skill/
+
+# Local Claude Code skills, not part of the app
+.claude/
+skills-lock.json
